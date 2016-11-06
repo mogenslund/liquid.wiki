@@ -1,1 +1,1 @@
-Welcome to the liquid wiki!
+Welcome to the Liquid wiki!
