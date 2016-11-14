@@ -1,11 +1,11 @@
 This section is for regular users on how to do stuff in Liquid.
 
 # The .liq file
-If there is a file named ".liq" in the home directory, the code will be loaded right after the editor has been loaded on startup.
+If there is a file named `.liq` in the home directory, the code will be loaded right after the editor has been loaded on startup.
 
-Another file can be loaded using the commandline parameter "--load=". So if you want to load "/tmp/tmp.clj" on startup using the parameter "--load=/tmp/tmp.clj".
+Another file can be loaded using the commandline parameter `--load=`. So if you want to load `/tmp/tmp.clj` on startup using the parameter `--load=/tmp/tmp.clj`.
 
-To avoid loading any files use "--no-init-file". (I use that for testing.)
+To avoid loading any files use `--no-init-file`. (I use that for testing.)
 
 ## Examples
 
