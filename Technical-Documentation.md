@@ -23,11 +23,29 @@ To understand the flow through the main loop, here is a detailed case of the act
 
 ## Data structures and transitions
 ### Screen
-`"(defn "` ->  `"(defn a"`
+Before:
+
+```clojure
+(defn   
+```
+
+After:
+
+```clojure
+(defn a
+```
 
 ### Slider
-`{:before '(" " "n" "f" "e" "d" "(") :after '()}` ->  
-`{:before ("a" " " "n" "f" "e" "d" "(") :after '()}`
+Before:
+
+```clojure
+{:before '(" " "n" "f" "e" "d" "(") :after '()} 
+```
+After:
+
+```clojure
+{:before '("a" " " "n" "f" "e" "d" "(") :after '()}
+```
 
 ### Rendered line
 ```clojure
