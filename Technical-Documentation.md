@@ -23,15 +23,18 @@ To understand the flow through the main loop, here is a detailed case of the act
 
 ## Data structures and transitions
 ### Screen
-`"(defn "` ->  
-"(defn a"`
+`"(defn "` ->  `"(defn a"`
 
 ### Slider
 `{:before '(" " "n" "f" "e" "d" "(") :after '()}` ->  
 `{:before ("a" " " "n" "f" "e" "d" "(") :after '()}`
 
 ### Rendered line
-`'("(" {:face :type1 :bgface :plain} "d" "e" "f" "n" {:face :plain :bgface :plain} " " {:face :type2 :bgface :plain} "a")`
+```clojure
+'("(" {:face :type1 :bgface :plain} "d" "e" "f" "n"
+{:face :plain :bgface :plain} " "
+{:face :type2 :bgface :plain} "a")
+```
 
 In the terminal case the formatting tags are translated into escape codes to change text colors.
 
