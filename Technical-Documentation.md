@@ -18,8 +18,8 @@ To understand the flow through the main loop, here is a detailed case of the act
    * `(buffer/insert "a")` calls `(slider/insert "a")` on the associated slider which updates the data structure.
 7. CORE: windows and corresponding buffers are retrieved from editor
 8. CORE: windows and buffers are used to render sets of lines with formatting tags
-9: CORE: Formatted lines are translated to ui commands to be displayed on screen
-10: USER: The user sees "a" on the screen.
+9. CORE: Formatted lines are translated to ui commands to be displayed on screen
+10. USER: The user sees "a" on the screen.
 
 ## Data structures and transitions
 ### Screen
