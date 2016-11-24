@@ -42,11 +42,4 @@ These are only sample mappings, feel free to modify or add your favorite Emacs k
 ;; Making the new mode the default
 (editor/set-default-mode mode)
 
-;; Using the mode also for the current buffer,
-;; since otherwise, only new buffer will have this mode.
-(editor/set-mode mode)
-
-;; Just inserting some text into current buffer
-;; to verify the script was executed.
-(editor/insert "This is emacs mode.")
 ```
