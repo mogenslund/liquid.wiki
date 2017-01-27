@@ -1,4 +1,6 @@
-# Examples of the different data structures involved from entered text to rendered text
+This document shows by example how text is stored inside Liquid and how the text is transformed internally through the system from entered text to displayed text.
+
+Examples of the different data structures involved from entered text to rendered text
 
 ## Screenshot
 ![Screenshot](datatransformation.png)
