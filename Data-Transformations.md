@@ -1,21 +1,21 @@
-This document shows by example how text is stored inside Liquid and how the text is transformed internally through the system from entered text to displayed text.
-
-Examples of the different data structures involved from entered text to rendered text
+This document shows, by example, how text is stored inside Liquid and how the text is transformed, internally, through the system from the text is entered to the displayed text.
 
 ## Screenshot
-What is seen on the screen:
+This screenshot shows what is displayed in Liquid. The following sections shows the stages the content undergoes to be displayed like this.
 
 ![Screenshot](datatransformation.png)
 
 ## Text typed
-What text was typed into the program:
+The characters below are those that were typed into Liquid:
 
 ```
 (defn myfun\n  []\n  (println "This is a long line"))
 ```
+
 (The cursor is then placed just before the "t" in "println".)
+
 ## Slider
-How the entered text is stored.
+The slider is the name of the data structure containing the text that was entered. It consist of two list of characters, some metadata and a map of marks.
 
 The ```:before``` keyword contains the list of characters before the cursor in reverse order.
 
@@ -25,7 +25,7 @@ The ```:after``` keyword contains the list of characters after the cursor in nor
 
 ```:point```, ```:linenumber```, ```:totallines``` are just meta information to make lookup faster. Their values can be derived from ```:before``` and ```:after```.
 
-```:marks``` is a map of strings to positions, so it will be possible to movearound the slider and keep track of needed points.
+```:marks``` is a map of strings to positions, it is used to "save" points when moving around the slider. Those points may be related to selection or temporary points used when analysing the text structure for syntax highligting e.t.c.
 
 ```clojure
 {:before ("n" "i" "r" "p" "(" " " " " "\n" "]" "[" " " " " "\n" "n" "u" "f" "y" "m"
@@ -40,6 +40,14 @@ The ```:after``` keyword contains the list of characters after the cursor in nor
 ```
 
 ## Wrapped text
+When the text is wrapped, a new slider is created with "\n" characters placed were the wrap is calculated.
+
+Also the text is moved in relation to the tow (top-of-window) which is were the first visual charater is located.
+
+In short: This a restructuring of the text to fit a window, with only some parts of the text being visible. For later syntax highlighting only the visual parts are needed.
+
+The real cursor position is captured in ```:marks```, so the cursor glyph can be drawn at the right place.
+
 ```clojure
 {:before ()
  :after ("(" "d" "e" "f" "n" " " "m" "y" "f" "u" "n" "\n"
@@ -52,8 +60,9 @@ The ```:after``` keyword contains the list of characters after the cursor in nor
  :marks {"cursor" 24}}
 ```
 
-
 ## With Syntax highlight
+Syntax highlight information is inserted into the slider. They are small maps with keys ```:face``` and ```:bgface```, to specify changes to foreground and background color.
+
 ```clojure
 {:before ()
  :after ("(" {:face :type1, :bgface :plain} "d" "e" "f" "n" {:face :type2, :bgface :plain}
