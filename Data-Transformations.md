@@ -1,5 +1,7 @@
 This document shows, by example, how text is stored inside Liquid and how the text is transformed, internally, through the system from the text is entered to the displayed text.
 
+The purpose is to explain the structure of the code that handles and manipulates the text, but also to have some samples to use, when improvements or extensions are writtin to the program. If someone needs to display the text in a different format, knowing the internal representations is useful.
+
 ## Screenshot
 This screenshot shows what is displayed in Liquid. The following sections shows the stages the content undergoes to be displayed like this.
 
@@ -79,6 +81,26 @@ Syntax highlight information is inserted into the slider. They are small maps wi
 ```
 
 ## Split into lines
+The the slider with highlighted text is split into a list of lines, where the number is lines matches the number of rows on the window where the text is displayed. So this is close the finel representation of the window content.
 
+Each lines can be compare to the lines of what is currently displayed, so only different lines are needed to be drawn.
+
+```clojure
+(
+   (  "(" {:face :type1, :bgface :plain} "d" "e" "f" "n"
+      {:face :type2, :bgface :plain} " " "m" "y" "f" "u" "n")
+
+   (  {:face :plain, :bgface :plain} " " " " "[" "]")
+
+   (  " " " " "(" "p" "r" "i" "n" {:face :plain, :bgface :cursor2} "t"
+      {:face :plain, :bgface :plain} "l" "n" " "
+      {:face :string, :bgface :plain} "\"" "T" "h" "i" "s" " " "i" "s" " ")
+
+   (  {:face :string, :bgface :plain} "a" " " "l" "o" "n" "g"
+      " " "l" "i" "n" "e" "\"" {:face :plain, :bgface :plain} ")" ")")
+
+   (  "")
+)
+```
 
 ## With console escape codes
