@@ -17,15 +17,15 @@ What text was typed into the program:
 ## Slider
 How the entered text is stored.
 
-The ```clojure :before``` keyword contains the list of characters before the cursor in reverse order.
+The ```:before``` keyword contains the list of characters before the cursor in reverse order.
 
-The ```clojure :after``` keyword contains the list of characters after the cursor in normal order.
+The ```:after``` keyword contains the list of characters after the cursor in normal order.
 
 (So moving the cursor one character is the same as moving the first element from one list to the other.)
 
-```clojure :point```, ```clojure :linenumber```, ```clojure :totallines``` are just meta information to make lookup faster. Their values can be derived from :before and :after.
+```:point```, ```:linenumber```, ```:totallines``` are just meta information to make lookup faster. Their values can be derived from ```:before``` and ```:after```.
 
-:marks is a map of strings to positions, so it will be possible to movearound the slider and keep track of needed points.
+```:marks``` is a map of strings to positions, so it will be possible to movearound the slider and keep track of needed points.
 
 ```clojure
 {:before ("n" "i" "r" "p" "(" " " " " "\n" "]" "[" " " " " "\n" "n" "u" "f" "y" "m" " " "n" "f" "e" "d" "(")
