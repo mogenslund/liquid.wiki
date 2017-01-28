@@ -10,10 +10,8 @@ What is seen on the screen:
 ## Text typed
 What text was typed into the program:
 
-```clojure
-(defn myfun
-  []
-  (println "This is a long line"))
+```
+(defn myfun\n  []\n  (println "This is a long line"))
 ```
 (The cursor is then placed just before the "t" in "println".)
 ## Slider
