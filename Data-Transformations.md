@@ -28,8 +28,10 @@ The ```:after``` keyword contains the list of characters after the cursor in nor
 ```:marks``` is a map of strings to positions, so it will be possible to movearound the slider and keep track of needed points.
 
 ```clojure
-{:before ("n" "i" "r" "p" "(" " " " " "\n" "]" "[" " " " " "\n" "n" "u" "f" "y" "m" " " "n" "f" "e" "d" "(")
- :after ("t" "l" "n" " " "\"" "T" "h" "i" "s" " " "i" "s" " " "a" " " "l" "o" "n" "g" " " "l" "i" "n" "e" "\"" ")" ")")
+{:before ("n" "i" "r" "p" "(" " " " " "\n" "]" "[" " " " " "\n" "n" "u" "f" "y" "m"
+          " " "n" "f" "e" "d" "(")
+ :after ("t" "l" "n" " " "\"" "T" "h" "i" "s" " " "i" "s" " " "a"
+         " " "l" "o" "n" "g" " " "l" "i" "n" "e" "\"" ")" ")")
  :point 24
  :linenumber 3
  :totallines 3
@@ -56,8 +58,9 @@ The ```:after``` keyword contains the list of characters after the cursor in nor
 {:before ()
  :after ("(" {:face :type1, :bgface :plain} "d" "e" "f" "n" {:face :type2, :bgface :plain}
          " " "m" "y" "f" "u" "n" "\n" {:face :plain, :bgface :plain} " " " " "[" "]" "\n"
-         " " " " "(" "p" "r" "i" "n" {:face :plain, :bgface :cursor2} "t" {:face :plain, :bgface :plain}
-         "l" "n" " " {:face :string, :bgface :plain} "\"" "T" "h" "i" "s" " " "i" "s" " " "\n"
+         " " " " "(" "p" "r" "i" "n" {:face :plain, :bgface :cursor2}
+         "t" {:face :plain, :bgface :plain} "l" "n" " "
+         {:face :string, :bgface :plain} "\"" "T" "h" "i" "s" " " "i" "s" " " "\n"
          {:face :string, :bgface :plain} "a" " " "l" "o" "n" "g" " " "l" "i" "n" "e" "\""
          {:face :plain, :bgface :plain} ")" ")")
  :point 0
