@@ -81,9 +81,9 @@ Syntax highlight information is inserted into the slider. They are small maps wi
 ```
 
 ## Split into lines
-The the slider with highlighted text is split into a list of lines, where the number is lines matches the number of rows on the window where the text is displayed. So this is close the finel representation of the window content.
+The slider with highlighted text is split into a list of lines, where the number of lines matches the number of rows on the window, where the text is displayed. So this is close the finel representation of the window content.
 
-Each lines can be compare to the lines of what is currently displayed, so only different lines are needed to be drawn.
+Each lines can be compared to the lines of what is currently displayed, so only different lines are needed to be redrawn.
 
 ```clojure
 (
