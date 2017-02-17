@@ -120,4 +120,6 @@ The rendered lines are generated from the lines split above and the information 
 
 ```
 
+A complete display will be determined by a list of rendered lines structures.
+
 ## With console escape codes
