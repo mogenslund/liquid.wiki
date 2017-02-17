@@ -103,4 +103,20 @@ Each lines can be compared to the lines of what is currently displayed, so only 
 )
 ```
 
+## Rendered lines
+The rendered lines are generated from the lines split above and the information from the window, containing display information. The result is a list of lines with information about which row and which column on the display the line should be printed.
+
+```clojure
+({:column 44, :row 1, :line ("(" {:face :type1, :bgface :plain} "d" "e" "f" "n"
+                             {:face :type2, :bgface :plain} " " "m" "y" "f" "u" "n")}
+ {:column 44, :row 2, :line ({:face :plain, :bgface :plain} " " " " "[" "]")}
+ {:column 44, :row 3, :line (" " " " "(" "p" "r" "i" "n" {:face :plain, :bgface :cursor2} "t"
+                             {:face :plain, :bgface :plain} "l" "n" " "
+                             {:face :string, :bgface :plain} "\"" "T" "h" "i" "s" " " "i" "s" " ")}
+ {:column 44, :row 4, :line ({:face :string, :bgface :plain} "a" " " "l" "o" "n" "g"
+                             " " "l" "i" "n" "e" "\"" {:face :plain, :bgface :plain} ")" ")")}
+ {:column 44, :row 5, :line ("")})
+
+```
+
 ## With console escape codes
