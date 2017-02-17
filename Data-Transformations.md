@@ -112,7 +112,8 @@ The rendered lines are generated from the lines split above and the information 
  {:column 44, :row 2, :line ({:face :plain, :bgface :plain} " " " " "[" "]")}
  {:column 44, :row 3, :line (" " " " "(" "p" "r" "i" "n" {:face :plain, :bgface :cursor2} "t"
                              {:face :plain, :bgface :plain} "l" "n" " "
-                             {:face :string, :bgface :plain} "\"" "T" "h" "i" "s" " " "i" "s" " ")}
+                             {:face :string, :bgface :plain} "\"" "T" "h" "i" "s" " "
+                             "i" "s" " ")}
  {:column 44, :row 4, :line ({:face :string, :bgface :plain} "a" " " "l" "o" "n" "g"
                              " " "l" "i" "n" "e" "\"" {:face :plain, :bgface :plain} ")" ")")}
  {:column 44, :row 5, :line ("")})
