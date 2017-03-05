@@ -17,12 +17,13 @@ These are only sample mappings, feel free to modify or add your favorite Emacs k
 (ns user
   (:require [dk.salza.liq.editor :as editor]
             [dk.salza.liq.mode :as mode]
-            [dk.salza.liq.modes.plainmode :as plainmode]
+            [dk.salza.liq.modes.textmode :as textmode]
+            [dk.salza.liq.syntaxhl.clojuremdhl :as clojuremdhl]
             [clojure.string :as str]))
 
-;; Creating a new mode by modifying plainmode
+;; Creating a new mode by modifying textmode
 (def mode
-  (-> dk.salza.liq.modes.plainmode/mode
+  (-> (textmode/create clojuremdhl/next-face)
     (mode/swap-actionmapping)
     (mode/set-actions
       {:tab #(editor/insert "\t")
@@ -41,5 +42,4 @@ These are only sample mappings, feel free to modify or add your favorite Emacs k
 
 ;; Making the new mode the default
 (editor/set-default-mode mode)
-
 ```
