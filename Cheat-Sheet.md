@@ -42,7 +42,8 @@ The `Tab` key switches between navigation mode (blue cursor) and insert mode (gr
       C-e: Evaluate current file without capturing output (for (re)-loading internal stuff)
       E:   Evaluate current file
       e:   Evaluate current s-expression
-      1:   Select current s-expression (Multiple presses will make the cursor switch between begin and end parenthesis.)
+      1:   Select current s-expression
+           (Multiple presses will make the cursor switch between begin and end parenthesis.)
 
 # Macro recording
       H:   Start and stop recording
@@ -67,7 +68,8 @@ When typing `C-space` a typeahead screen is shown with the following keybindings
       C-k: Select next result
       C-i: Select previous result
       C-g: Quit Command Typeahead
-      enter: Choose the selected result. If it is a snippet, the result will be pasted. If it is a command it will be executed. If it is a buffer, the buffer will be chosen.
+      enter: Choose the selected result. If it is a snippet, the result will be pasted.
+             If it is a command it will be executed. If it is a buffer, the buffer will be chosen.
 
 # Find File
 When typing `C-f` a typeahead file chooser will be shown with the following keybindings:
@@ -76,7 +78,8 @@ When typing `C-f` a typeahead file chooser will be shown with the following keyb
       C-k: Select the next file
       C-i: Select the previous file
       C-g: Quit Find File
-      enter: If the selection is a file the file will be opened. If it is a folder, a new typeahead will be started below that.
+      enter: If the selection is a file the file will be opened.
+             If it is a folder, a new typeahead will be started below that.
 
 # Headline and Function Navigation
 When typing `gh (blue cursor)` a typeahead headline navigator will be shown with the following keybindings:
