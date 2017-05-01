@@ -1,0 +1,21 @@
+Here are some notes for those who wants Emacs or Vim keybindings.
+
+# Running with bindings
+To run with Vim bindings execute:
+
+    java -jar liq.jar --vim
+
+To run with Emacs bindings execute:
+
+    java -jar liq.jar --emacs
+
+# Contributing
+Since I will be using the default key bindings, I will be quite cooperative if someone wants to make contributions to the Vim or Emacs keybindings. The files to editor are:
+
+[vimkeys.clj](liquid/src/dk/salza/liq/extensions/vimkeys.clj)
+
+[emacskeys.clj](liquid/src/dk/salza/liq/extensions/vimkeys.clj).
+
+Most function calls will point to a function (or collection of functions) here:
+
+[editor.clj](liquid/src/dk/salza/liq/editor.clj) 
