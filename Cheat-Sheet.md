@@ -10,7 +10,9 @@ Uppercase: `A` means `shift + a`
 # Switch keymapping
 The `Tab` key switches between navigation mode (blue cursor) and insert mode (green cursor).
 
-# Navigation (blue cursor)
+# Mappings
+
+## Navigation (blue cursor)
       C-space: Start command typeahead (See Command Type ahead below)
       l:   Right (Arrow Right will also work)
       j:   Left (Arrow Left will also work)
@@ -23,7 +25,7 @@ The `Tab` key switches between navigation mode (blue cursor) and insert mode (gr
            If it is a function, Liquid will try to navigate to the definition.
            If it is a url it will try to open the url in a browser.)
 
-# Delete and Insert (blue cursor)
+## Delete and Insert (blue cursor)
       x:   Delete char
       Backspace: Delete backward
       yy:  Copy line or selection
@@ -36,22 +38,22 @@ The `Tab` key switches between navigation mode (blue cursor) and insert mode (gr
       K:   Move line down
       v:   Begin or cancel selection
 
-# Filehandling (blue cursor)
+## Filehandling (blue cursor)
       s:   Save file
       C-f: Open file
 
-# Clojure code
+## Clojure code
       C-e: Evaluate current file without capturing output (for (re)-loading internal stuff)
       E:   Evaluate current file
       e:   Evaluate current s-expression
       1:   Select current s-expression
            (Multiple presses will make the cursor switch between begin and end parenthesis.)
 
-# Macro recording
+## Macro recording
       H:   Start and stop recording
       h:   Play recording
 
-# Searching (blue cursor)
+## Searching (blue cursor)
       C-s: Search (Type a search string an press enter)
       n:   Next search result
 
@@ -59,11 +61,11 @@ The `Tab` key switches between navigation mode (blue cursor) and insert mode (gr
       C-h f (Typeahead help for some functions)
       C-h a Apropos function. Free text search in documentation
 
-# Quit
+## Quit
       C-q  Quit editor
       C-M-q Force quit editor (Will quit even though there are unsaved files.)
       
-# Command Typeahead
+## Command Typeahead
 When typing `C-space` a typeahead screen is shown with the following keybindings:
 
       space: Space is considered a "wildcard" in typeahead, so "some g" will match: "Something".
@@ -73,7 +75,7 @@ When typing `C-space` a typeahead screen is shown with the following keybindings
       enter: Choose the selected result. If it is a snippet, the result will be pasted.
              If it is a command it will be executed. If it is a buffer, the buffer will be chosen.
 
-# Find File
+## Find File
 When typing `C-f` a typeahead file chooser will be shown with the following keybindings:
 
       space: Space is considered a "wildcard" in typeahead, so "my le" will match: "Myfile".
@@ -83,7 +85,7 @@ When typing `C-f` a typeahead file chooser will be shown with the following keyb
       enter: If the selection is a file the file will be opened.
              If it is a folder, a new typeahead will be started below that.
 
-# Headline and Function Navigation
+## Headline and Function Navigation
 When typing `gh (blue cursor)` a typeahead headline navigator will be shown with the following keybindings:
 
       space: Space is considered a "wildcard" in typeahead, so "my li" will match: "My headline".
