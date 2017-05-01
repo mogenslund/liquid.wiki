@@ -13,7 +13,7 @@ To run with Emacs bindings execute:
 Since I will be using the default key bindings, I will be quite cooperative if someone wants to make contributions to the Vim or Emacs keybindings. The files to editor are:
 
 [vimkeys.clj](https://github.com/mogenslund/liquid/tree/master/src/dk/salza/liq/extensions/vimkeys.clj)  
-[emacskeys.clj](https://github.com/mogenslund/liquid/tree/master/src/dk/salza/liq/extensions/emacskeys.clj).
+[emacskeys.clj](https://github.com/mogenslund/liquid/tree/master/src/dk/salza/liq/extensions/emacskeys.clj)
 
 Most function calls will point to a function (or collection of functions) here:
 
