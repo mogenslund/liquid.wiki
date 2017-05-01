@@ -62,6 +62,7 @@ The `Tab` key switches between navigation mode (blue cursor) and insert mode (gr
       
 # Command Typeahead
 When typing `C-space` a typeahead screen is shown with the following keybindings:
+
       space: Space is considered a "wildcard" in typeahead, so "some g" will match: "Something".
       C-k: Select next result
       C-i: Select previous result
@@ -70,6 +71,7 @@ When typing `C-space` a typeahead screen is shown with the following keybindings
 
 # Find File
 When typing `C-f` a typeahead file chooser will be shown with the following keybindings:
+
       space: Space is considered a "wildcard" in typeahead, so "my le" will match: "Myfile".
       C-k: Select the next file
       C-i: Select the previous file
@@ -78,6 +80,7 @@ When typing `C-f` a typeahead file chooser will be shown with the following keyb
 
 # Headline and Function Navigation
 When typing `gh (blue cursor)` a typeahead headline navigator will be shown with the following keybindings:
+
       space: Space is considered a "wildcard" in typeahead, so "my li" will match: "My headline".
       C-k: Select the next headline
       C-i: Select the previous headline
