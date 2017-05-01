@@ -19,7 +19,9 @@ The `Tab` key switches between navigation mode (blue cursor) and insert mode (gr
       space: Page down
       m:   Switch to previous buffer (Usefull for swithing forth and back between two buffers)
       o:   Other window (Move between main and prompt windows)
-      O:   Context action (If the cursor is on a filepath or name Liquid will try to open that file. If it is a function, Liquid will try to navigate to the definition.)
+      O:   Context action (If the cursor is on a filepath Liquid will try to open that file.
+           If it is a function, Liquid will try to navigate to the definition.
+           If it is a url it will try to open the url in a browser.)
 
 # Delete and Insert (blue cursor)
       x:   Delete char
