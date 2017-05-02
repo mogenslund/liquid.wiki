@@ -31,10 +31,10 @@ Type filename:
 
     user.clj
 
-And press enter to choose the file.  
+And press `enter` to choose the file.  
 You have now opened /tmp/user.clj
 
-Press tab to switch to insert mode (green cursor). Then type:
+Press `tab` to switch to insert mode (green cursor). Then type:
 
 ```clojure
 (ns user
@@ -49,7 +49,7 @@ Press tab to switch to insert mode (green cursor). Then type:
 (editor/set-global-key :f6 buffer-to-html)
 ```
 
-Press tab to switch back to navigation mode (blue cursor) and press `s` to save the buffer.
+Press `tab` to switch back to navigation mode (blue cursor) and press `s` to save the buffer.
 
 Evaluate the buffer by pressing `E` (shift+e).
 
@@ -63,10 +63,10 @@ Type filename:
 
     test.md
 
-And press enter to choose the file.  
+And press `enter` to choose the file.  
 You have now opened /tmp/test.md
 
-Press tab to switch to insert mode (green cursor).
+Press `tab` to switch to insert mode (green cursor).
 
 Type:
 
@@ -82,3 +82,7 @@ Use the new function by typing:
     f6
 
 If everything worked well, the corresponding html is written to the prompt buffer.
+
+This is just an example. you can use anything from the classpath you specify when starting Liquid.
+
+If the file had been saved as `/home/<user>/.liq` the keybinding would be loaded automatically when Liquid is started (with the dependend libraries on the classpath).
