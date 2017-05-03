@@ -1,5 +1,7 @@
 Here are some notes for those who wants Emacs or Vim keybindings.
 
+*I will encourage to give the default keybinds a try though.* See [Cheatsheet](https://github.com/mogenslund/liquid/wiki/Cheat-Sheet)
+
 # Running with bindings
 To run with Vim bindings execute:
 
