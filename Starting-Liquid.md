@@ -33,3 +33,30 @@ If Liquid is started from source use:
     java -cp $HOME/proj/liquid/src:$HOME/proj/liquid/resources:$HOME/src clojure.main -m dk.salza.liq.core
 
 See [.liq](Dot-Liq) for further details about how to use extensions.
+
+# Starting with leiningen
+Any leiningen project can be started together with Liquid, like `lein repl`, a `lein liq` command can be created. Assume the project is named my-project. In the project.clj file change the line
+
+```clojure
+    :profiles {:uberjar {:aot :all}
+```
+
+to
+
+```clojure
+  :profiles {:uberjar {:aot :all}
+             :liq {:main dk.salza.liq.core
+                   :dependencies [[mogenslund/liquid "0.8.0"]]}}
+  :aliases {"liq" ["with-profile" "liq" "run" "--load=.liq"]})
+```
+
+In the same folder as project.clj add a file .liq with the content:
+
+```clojure
+(ns user)
+
+;; Not needed after version 0.8.0
+(editor/add-searchpath (.getCanonicalPath (clojure.java.io/file "")))
+```
+
+Now running `lein liq` will start Liquid and C-space will provide typeahad to navigate the files in the project.
