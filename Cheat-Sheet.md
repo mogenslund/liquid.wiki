@@ -25,10 +25,11 @@ The `Tab` key switches between navigation mode (blue cursor) and insert mode (gr
            If it is a function, Liquid will try to navigate to the definition.
            If it is a url it will try to open the url in a browser.)
 
-## Delete and Insert (blue cursor)
+## Copy, Delete and Insert (blue cursor)
       x:   Delete char
       Backspace: Delete backward
       yy:  Copy line or selection
+      yc:  Copy context (Word, filename, url, ...)
       pp:  Paste on new line
       ph:  Paste
       dd:  Delete line or selection
@@ -40,7 +41,7 @@ The `Tab` key switches between navigation mode (blue cursor) and insert mode (gr
 
 ## Filehandling (blue cursor)
       s:   Save file
-      C-f: Open file
+      C-f: Open file (See Find File section)
 
 ## Clojure code
       C-e: Evaluate current file without capturing output (for (re)-loading internal stuff)
@@ -58,6 +59,7 @@ The `Tab` key switches between navigation mode (blue cursor) and insert mode (gr
       n:   Next search result
 
 # Help
+      C-h h Index of Help files
       C-h f (Typeahead help for some functions)
       C-h a Apropos function. Free text search in documentation
 
