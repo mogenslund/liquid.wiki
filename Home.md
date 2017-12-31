@@ -1,4 +1,5 @@
 Welcome to the Liquid wiki!
 
-[User Documentation](User-Documentation)  
-[Technical Documentation](Technical-Documentation)
+The documentation is located here:
+
+[salza.dk](http://salza.dk/index.html)  
